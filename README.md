@@ -2,13 +2,61 @@
 
 A curated archive of the algorithms, data structures, and problem-solving patterns I mastered during my competitive programming journey.
 
-## Topics Covered
-- **Data Structures**
-- **Graphs & Trees**
-- **Dynamic Programming**
-- **Mathematics & Number Theory**
-- **Strings**
-- **Greedy & Constructive Algorithms**
+## Repository Index
 
-## Repository Structure
+### [Graphs](./Graphs)
+- [Bellman-Ford](./Graphs/bellman_ford.cpp)
+- [Dinic's Max Flow](./Graphs/Dinic_Flow.cpp)
+- [DSU (Disjoint Set Union)](./Graphs/DSU.cpp)
+- [Edmonds-Karp Max Flow](./Graphs/edmonds_karp.cpp)
+- [LCA (Lowest Common Ancestor)](./Graphs/LCA.cpp)
+- [MCMF (Min-Cost Max-Flow)](./Graphs/MCMF.cpp)
 
+### [Masks](./Masks)
+- [Bit Masks](./Masks/bit_masks.cpp)
+- [XOR Basis](./Masks/Xor_basis.cpp)
+
+### [Math & Geometry](./Math%20&%20Geometry)
+- [Big Integer Multiplication](./Math%20&%20Geometry/big_int_mul.cpp)
+- [Euler's Totient Function (Phi)](./Math%20&%20Geometry/euler_phi.cpp)
+- [Extended GCD](./Math%20&%20Geometry/extended_gcd.cpp)
+- [Factorials & Primes](./Math%20&%20Geometry/factorial_primes.cpp)
+- [FFT](./Math%20&%20Geometry/FFT.cpp)
+- [FFT with Modulo](./Math%20&%20Geometry/FFT_with_MOD.cpp)
+- [FWHT (Fast Walsh-Hadamard Transform)](./Math%20&%20Geometry/FWHT.cpp)
+- [Geometry](./Math%20&%20Geometry/geometry.cpp)
+- [Lucas nCr Mod P](./Math%20&%20Geometry/lucas_ncr.cpp)
+- [Matrix Exponentiation](./Math%20&%20Geometry/matrix_power.cpp)
+- [Möbius Function](./Math%20&%20Geometry/mobius.cpp)
+- [NTT (Number Theoretic Transform)](./Math%20&%20Geometry/NTT.cpp)
+- [Permutations](./Math%20&%20Geometry/permutations.cpp)
+- [3-Prime NTT](./Math%20&%20Geometry/three_prime_NTT.cpp)
+
+### [Number Theory](./Number%20Theory)
+- [Combinatorics](./Number%20Theory/combinatorics.cpp)
+- [Fast Power & Modular Inverse](./Number%20Theory/fast_power_and_inverse.cpp)
+- [Miller-Rabin Primality Test](./Number%20Theory/miller_rabin.cpp)
+- [Pollard's Rho Factorization](./Number%20Theory/pollard_rho.cpp)
+- [Sieve of Eratosthenes](./Number%20Theory/sieve.cpp)
+- [SPF (Smallest Prime Factor)](./Number%20Theory/spf.cpp)
+
+### [Range Queries](./Range%20Queries)
+- [Merge Sort Tree](./Range%20Queries/MergeSortTree.cpp)
+- [Mo's Rollback Trick](./Range%20Queries/MO's_Rollback.cpp)
+- [Mo's Algorithm](./Range%20Queries/MO'sAlgorithm.cpp)
+- [Persistent Segment Tree (Array)](./Range%20Queries/PersistentSegmentTree_array.cpp)
+- [Persistent Segment Tree (Pointer)](./Range%20Queries/PersistentSegmentTree_pointer.cpp)
+- [Persistent Segment Tree (Lazy)](./Range%20Queries/PersistentSegmentTreeLazy.cpp)
+- [Segment Tree (SD)](./Range%20Queries/Seg_Tree_SD.cpp)
+- [Segment Tree](./Range%20Queries/SegTree.cpp)
+- [Segment Tree Hashing](./Range%20Queries/SegTreeHashing.cpp)
+- [Segment Tree Hashing (Lazy)](./Range%20Queries/SegTreeHashingLazy.cpp)
+- [Lazy Segment Tree](./Range%20Queries/SegTreeLazy.cpp)
+- [Sparse Table](./Range%20Queries/SparseTable.cpp)
+
+### [Strings](./Strings)
+- [Aho-Corasick](./Strings/Aho-Corasick.cpp)
+- [KMP](./Strings/KMP.cpp)
+- [KMP Automaton](./Strings/KMPAutomaton.cpp)
+- [Suffix Automaton](./Strings/SuffixAutomaton.cpp)
+- [Suffix Array](./Strings/SuffixArray.cpp)
